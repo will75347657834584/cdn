@@ -1,0 +1,20 @@
+{
+  "cdns": [
+    "https://cdn.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://fastly.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://cdn.statically.io/gh/{user}/{repo}@{ref}/{path}",
+    "https://cdn.jsdmirror.cn/gh/{user}/{repo}@{ref}/{path}",
+    "https://jsdelivr.topthink.com/gh/{user}/{repo}@{ref}/{path}",
+    "https://gcore.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://testingcf.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://originfastly.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://origin2.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://quantil.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}",
+    "https://raw.githack.com/{user}/{repo}/{ref}/{path}",
+    "https://jsdelivr.codeqihan.com/gh/{user}/{repo}@{ref}/{path}",
+    "https://cdn.bili33.top/gh/{user}/{repo}@{ref}/{path}",
+    "https://jsdelivr.qaq.qa/gh/{user}/{repo}@{ref}/{path}",
+    "https://cdn.gitdelivr.in/gh/{user}/{repo}@{ref}/{path}",
+    "https://raw.githubusercontent.com/{user}/{repo}/{ref}/{path}"
+  ]
+}
